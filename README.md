@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 Current draw is treated as constant and the usable fraction is supplied by the caller. The estimate ignores voltage cutoff, battery aging, temperature, transient loads, and regulator losses; it is not a safety or endurance guarantee.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
