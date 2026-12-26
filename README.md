@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m robot_battery_runtime "{"capacity_mah":2000,"usable_fraction":0.8,"current_ma":400}"
+py -m robot_battery_runtime '{"capacity_mah":2000,"usable_fraction":0.8,"current_ma":400}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
